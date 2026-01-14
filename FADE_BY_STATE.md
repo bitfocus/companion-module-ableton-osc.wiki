@@ -83,4 +83,4 @@ Volume:     [Off] ----|______|/ / / / |_________________________________|_______
 
 ## Example Configuration
 
-![Audio Follow Video Timeline](../img/AfV.png)
+![Audio Follow Video Timeline](https://github.com/bitfocus/companion-module-ableton-osc/blob/main/img/AfV.png)
