@@ -1,6 +1,6 @@
-# Table of Contents
+**[Home](Home)**
 
-- [Home](Home)
-- [Installation & Setup](INSTALL)
-- [Usage Guide](USAGE)
-- [Advanced Feature: Fade Track by State](FADE_BY_STATE)
+**Documentation**
+- [Installation](https://github.com/bitfocus/companion-module-ableton-osc/blob/main/docs/INSTALL.md)
+- [Usage](https://github.com/bitfocus/companion-module-ableton-osc/blob/main/docs/USAGE.md)
+- [Advanced Fading](https://github.com/bitfocus/companion-module-ableton-osc/blob/main/docs/FADE_BY_STATE.md)
